@@ -1,8 +1,9 @@
 Sabeel Ur Rehman
 # Contributors
+- [Oluokun-Toheeb](https://github.com/03Zeus-Dev): This is my first contirbution here 
 - [Amit Kr Mahato](https://github.com/Amit-Mahato-0001) : First open source contribution :>
 - [azdineh](https://github.com/azdineh) : this is my  contriubution.
-- [Abhinav Vaidya](https://github.com/abhi9vaidya) : Happy New Year :)
+- [Abhinav Vaidya](https://github.com/abhi9vaidya) : Happy New Year
 -[Nishan](https://github.com/Nishan-Narvan)
 -[Rishitha-Dama](https://github.com/RishithaDama)
 - [Lahar-Solanki](https://github.com/Laharsolanki) : Excited for GSOC 2026 because it is my first time.
